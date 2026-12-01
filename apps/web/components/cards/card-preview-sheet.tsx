@@ -38,8 +38,6 @@ export function CardPreviewSheet({
 }: {
   open: boolean
   onOpenChange: (open: boolean) => void
-  // Mémorisé par l'appelant : un nouvel objet à chaque rendu relancerait le
-  // chargement du détail en boucle.
   tile: ShelfTile | null
   currency: Currency
   // Carte voisine de la liste d'où vient la feuille (balayage, `←`/`→`).

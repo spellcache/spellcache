@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/spellcache/spellcache/compare/v0.5.0...v0.5.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** patch vulnerable transitive dependencies ([#84](https://github.com/spellcache/spellcache/issues/84)) ([2bbdbdf](https://github.com/spellcache/spellcache/commit/2bbdbdf721c9d48209381b39873f2ccffe6594b5))
+
 ## [0.5.0](https://github.com/spellcache/spellcache/compare/v0.4.0...v0.5.0) (2026-10-13)
 
 
